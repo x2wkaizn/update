@@ -1,7 +1,7 @@
 {
-  "name": "freegui",
+  "name": "update",
   "version": "1.0.0",
-  "description": "freegui — s1z dashboard",
+  "description": "s1z dashboard",
   "main": "electron/main.js",
   "author": "killywilly",
   "license": "MIT",
